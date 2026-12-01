@@ -318,6 +318,33 @@ This is particularly relevant when designing agents that need to prioritise comp
 
 ---
 
+
+## Development Team Project – Group A
+
+### Project
+Design Proposal: An LLM-Powered Multi-Agent Research Assistant
+
+### My Contribution
+
+My responsibility within Group A was **Part 2 – Requirements, Assumptions and Tools**.
+
+My contribution included:
+
+- Defining the functional requirements for the research agent.
+- Defining non-functional requirements including resilience, traceability and resource constraints.
+- Documenting system assumptions.
+- Evaluating and selecting the proposed tools, models, APIs and development environment.
+- Comparing selected technologies with rejected alternatives.
+- Supporting the technology choices using concepts from intelligent-agent literature.
+
+The final design used Python, Groq-hosted Llama 3.3 70B with Ollama as a fallback, arXiv with Semantic Scholar as a secondary source, sentence-transformers for semantic ranking, JSON and Markdown for output, and pytest, VS Code, venv and GitHub for development and testing.
+
+### Reflection
+
+This activity strengthened my understanding of how system requirements influence technology selection in an intelligent-agent solution. I learned that technology choices should not be based only on functionality, but also on transparency, resilience, resource constraints and the characteristics of the operating environment.
+
+Working within a four-person team also required my section to remain consistent with the overall Planner, Retriever, Processor and Storage architecture. This highlighted the importance of clearly defined responsibilities and agreed interfaces when designing a multi-agent system.
+
 ## What Next? (Action)
 
 Following Unit 3, I want to develop a stronger understanding of how different architectural approaches can be applied to practical intelligent-agent systems.
